@@ -1,0 +1,52 @@
+html {
+ 
+  /* px means "pixels". The base font size is now 10 pixels high */
+ 
+  font-size: 60px;
+ 
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+ 
+  font-family: "Noto Sans TC", sans-serif;
+ 
+}
+h1 {
+  text-align:center;
+  font-size: 60px;
+  margin: 0;
+  padding: 60px 0;
+  color: #edeff2;
+  
+text-shadow: 3px 3px 1px black;
+}
+
+p,
+li,a {
+  color: rgb(121, 3, 113);
+  width: fit-content;
+  font-size: 30px;
+  padding: 5px 10px;
+  line-height: 2;
+  letter-spacing: 2px;
+}
+p{
+   color: rgb(121, 3, 113);
+}
+li {
+  color: rgb(239, 235, 238);
+    }
+    a{
+      font-size: 40px;
+color: rgb(97, 73, 162);
+    }
+body {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #338c46;
+  padding: 0 20px 20px 20px;
+  border: 20px solid black;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
